@@ -3,7 +3,7 @@
 
 
 Git : (https://github.com/FindClassAPP/FindClass).<br>
-Pitch : (https://youtu.be/t3VkxR4An4I).<br>
+Pitch : (https://bit.ly/2KZLyVn).<br>
 Canvas : (https://drive.google.com/open?id=0B20lvuK-OsynVXllQ2Jkd1FCQ25kSXpkYTE5TXlrMHNCcnBv)
 
 
