@@ -24,5 +24,6 @@ _Adelino Lourenço._<br>
 _José Neilton._<br> 
 _Mateus Resende._ <br>
 _Victor Souto._
-  
+
+>> Contato: findclass.contato@gmail.com  
 >>UFRPE-UAG 2018 ® Todos os direitos reservados.
