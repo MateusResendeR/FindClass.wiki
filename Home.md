@@ -8,7 +8,6 @@ Git : [FindClass.git](https://github.com/FindClassAPP/FindClass)<br>
 ## Entrega 2
 
 Pivotal Tracker disponível no site da disciplina.<br>
-Protótipos de tela :  [FindClass.prototipos](https://marvelapp.com/47b9bg1)
 
 
 ## Descrição
