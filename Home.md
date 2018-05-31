@@ -7,7 +7,7 @@ Git : [FindClass.git](https://github.com/FindClassAPP/FindClass)<br>
 
 ## Entrega 2
 
-Pivotal Tracker disponível no site da disciplina.<br>
+Pivotal Tracker: [FindClass.pivotalTracker](https://www.pivotaltracker.com/n/projects/2171844)<br>
 
 
 ## Descrição
