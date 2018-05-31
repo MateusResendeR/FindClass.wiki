@@ -8,5 +8,5 @@ _José Neilton_: aluno dedicado, consegue entender bem o que se pede e faz de tu
 _Mateus Resende_: aluno organizado, mantém sempre a agenda cheia de artefatos importantes a serem feitos.<br>
 <img src="https://scontent.fmcz1-1.fna.fbcdn.net/v/t1.0-9/16009_765212616868671_4468733371621218912_n.jpg?_nc_cat=0&oh=fbf827e99c3c069f2958bcdc4b2cdc77&oe=5B76A3DC" width="200" height="200" /> <br>
 
-_Victor Souto._: aluno persistente, sempre consegue obter bons resultados mesmo em tempos de crise.
+_Victor Souto._: aluno persistente, sempre consegue obter bons resultados mesmo em tempos de crise. <br>
 <img src="https://scontent.fmcz1-1.fna.fbcdn.net/v/t1.0-9/12651139_943902382390695_2689233819284892796_n.jpg?_nc_cat=0&oh=d9bd2a2dd70dd14e0d0aa08df25e5541&oe=5BC0C6E1" width="200" height="200" /> <br>
