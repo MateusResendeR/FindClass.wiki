@@ -3,7 +3,7 @@
 
 ## Entrega 1
 
-Git : [FindClass.git](https://github.com/FindClassAPP/FindClass)<br>
+Artefatos de Negócios : [FindClass.Artefatos](https://github.com/FindClassAPP/FindClass/wiki/Artefatos-de-Neg%C3%B3cio)<br>
 
 ## Entrega 2
 
