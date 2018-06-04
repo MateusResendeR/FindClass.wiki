@@ -8,7 +8,7 @@ A biblioteca utilizada no desenvolvimento do FindClass é a Mosby, ela tem como 
 
 ## Model-View-Presenter (MVP).
 
-O Model View Presenter (MVP) é uma variação do padrão de software MVC que também é usado para construção, principalmente, de interfaces gráficas. Assim como o MVC o MVP auxilia o desenvolvedor em separar o código em camadas para que o código seja melhor estruturado. Ele é composto por três camadas: Model, View e Presenter.<br>
+O Model View Presenter (MVP) é uma variação do padrão de software MVC que também é usado para construção, principalmente, de interfaces gráficas. Assim como o MVC, o MVP auxilia o desenvolvedor em separar o código em camadas para que o código seja melhor estruturado. Ele é composto por três camadas: Model, View e Presenter.<br>
 ![MVP](https://i.imgur.com/ILNFmdQ.png)
 
 
